@@ -1,0 +1,20 @@
+{
+    "short_name": "Fertilization",
+    "name": "Smart Fertilization",
+    "icons": [
+      {
+        "src": "/plantimg.png",
+        "type": "image/png",
+        "sizes": "192x192"
+      },
+      {
+        "src": "/plantimg.png",
+        "type": "image/png",
+        "sizes": "512x512"
+      }
+    ],
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FAFAF8",
+    "theme_color": "#4CAF50"
+  }
